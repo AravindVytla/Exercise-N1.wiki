@@ -20,7 +20,7 @@
 
 5. Choose a connection method:
 Select your driver and version and Add your connection string into your application code
-Replace with the password for the Laxmanreddy123 user. Replace myFirstDatabase with the name of the database that connections will use by default. Ensure any option params are URL encoded. Then copy the URL string link and paste it in the MongoDB connection code snippet in the created app.
+Replace with the password for the aravindsaivytla07 user. Replace myFirstDatabase with the name of the database that connections will use by default. Ensure any option params are URL encoded. Then copy the URL string link and paste it in the MongoDB connection code snippet in the created app.
 
 ![Screenshot (465)](https://user-images.githubusercontent.com/41795172/111286770-c698f600-85ff-11eb-95f3-6dfb3f7e62c2.png)
 
