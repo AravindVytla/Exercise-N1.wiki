@@ -24,7 +24,7 @@ Replace with the password for the aravindsaivytla07 user. Replace myFirstDatabas
 
 ![Screenshot (465)](https://user-images.githubusercontent.com/41795172/111286770-c698f600-85ff-11eb-95f3-6dfb3f7e62c2.png)
 
-6. I am using Mongo compass here to connect to the cluster and create a database. You can do it in MongoDB Atlas as well.
+6. I am using Mongo Atlas here to connect to the cluster and create a database. You can do it in MongoDB Compass as well.
 Click on Create Database and give the Database name and the Collection name.
 
 ![Screenshot (466)](https://user-images.githubusercontent.com/41795172/111286772-c7318c80-85ff-11eb-8f03-3238260431a8.png)
